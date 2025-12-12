@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="doc-title">Jeric Ponce Portfolio</title> 
+    
+    <link rel="stylesheet" href="css/style.css"> 
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap">
+</head>
+<body>
+    
+    <nav id="navbar">
+        <div class="logo">
+            <span class="logo-span">JP</span>
+            <span class="logo-span1">DEV</span>
+        </div>
+
+        <div id="desktop-links">
+            <ul>
+                <li><a href="#home" class="nav-link" data-i18n="nav-home">Home</a></li>
+                <li><a href="#about" class="nav-link" data-i18n="nav-about">About</a></li>
+                <li><a href="#experience" class="nav-link" data-i18n="nav-experience">Experience</a></li>
+                <li><a href="#projects" class="nav-link" data-i18n="nav-projects">Projects</a></li>
+                <li><a href="#contact" class="nav-link" data-i18n="nav-contact">Contact</a></li>
+                <li class="language-dropdown">
+                    <button class="lang-icon-btn" id="language-button" aria-expanded="false" aria-controls="lang-menu">
+                    
+                    </button>
+                    <ul class="lang-menu" id="lang-menu">
+                        <li><a href="#" data-lang="en" class="active-lang">English (US)</a></li>
+                        <li><a href="#" data-lang="tl">Tagalog (PH)</a></li>
+                        <li><a href="#" data-lang="es">Español (SP)</a></li>
+                        <li><a href="#" data-lang="zh">Chinese (CH)</a></li>
+                        <li><a href="#" data-lang="fr">French (FR)</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+        <button id="hamburger-icon" onclick="toggleMenu()">
+            <span class="hamburger-line line1"></span>
+            <span class="hamburger-line line2"></span>
+            <span class="hamburger-line line3"></span>
+        </button>
+    </nav> 
+
+    <div id="mobile-menu">
+        <ul>
+            <li class="language-dropdown">
+                    <button class="lang-icon-btn mobile-lang-toggle" id="mobile-language-button" aria-expanded="false" aria-controls="mobile-lang-menu">
+                    Language</button>
+                    <ul class="lang-menu mobile-lang-menu" id="mobile-lang-menu">
+                        <li><a href="#" data-lang="en" class="active-lang">English</a></li>
+                        <li><a href="#" data-lang="tl">Tagalog</a></li>
+                        <li><a href="#" data-lang="es">Español</a></li>
+                        <li><a href="#" data-lang="zh">Chinese</a></li>
+                        <li><a href="#" data-lang="fr">French</a></li>
+                    </ul>
+            </li>
+            <li><a href="#home" onclick="toggleMenu()" data-i18n="nav-home">Home</a></li>
+            <li><a href="#about" onclick="toggleMenu()" data-i18n="nav-about">About</a></li>
+            <li><a href="#experience" onclick="toggleMenu()" data-i18n="nav-experience">Experience</a></li>
+            <li><a href="#projects" onclick="toggleMenu()" data-i18n="nav-projects">Projects</a></li>
+            <li><a href="#contact" onclick="toggleMenu()" data-i18n="nav-contact">Contact</a></li>
+        </ul>
+    </div>
+
+    <main>
+        
+        <section class="home" id="home">
+            
+            <div class="hero-content-left">
+                <p class="intro-text" id="intro-left" data-i18n="hero-greeting"></p> 
+                <h1 class="main-name" id="name-text" data-i18n="hero-name-animated"></h1>
+                
+                <div class="social-icons hero-social-icons mt-3">
+                    <a href="https://web.facebook.com/jericdeniel.ponce/" target="_blank" class="social-link text-white">
+                        <img src="images/facebook.png" alt="Facebook link">
+                    </a>
+                    <a href="https://www.instagram.com/jd_pnc/" target="_blank" class="social-link text-white">
+                        <img src="images/instagram.png" alt="Instagram link">
+                    </a>
+                    <a href="https://linkedin.com/in/jeric-deniel-ponce-5379572b7" target="_blank" class="social-link text-white">
+                        <img src="images/linkedin.png" alt="LinkedIn link">
+                    </a>
+                </div>
+            </div>
+            
+            <div class="hero-image-container">
+                <img src="images/formal portfolio picture.jpg" alt="Formal Portfolio Picture">
+            </div>
+            
+            <div class="hero-content-right">
+                <p class="intro-text" id="intro-right" data-i18n="hero-static-title"></p>
+                <h1 class="main-profession" id="profession-text" data-i18n="hero-profession-animated"></h1>
+            
+                <div id="hero-actions-container">
+                    <a href="My Resume.pdf" download="My Resume.pdf" class="btn btn-primary hero-btn-lg" data-i18n="btn-resume">
+                        My Resume ⭳
+                    </a>      
+                </div>
+            </div>
+        </section>
+        
+        <section id="about" class="section">
+            <h2 class="section-title text-red" data-i18n="title-about">
+                About Me ?
+            </h2>
+            <div class="about-content">
+                <p data-i18n="about-p1">
+                    I am <strong>Jeric Ponce</strong>, a passionate and detail-oriented Creative Web Developer. My journey in development is focused on building responsive, aesthetically pleasing, and highly functional web applications. I thrive in environments where design meets robust engineering.
+                </p>
+                <p data-i18n="about-p2">
+                    My core expertise includes modern JavaScript frameworks, efficient backend development, and ensuring seamless user experiences across all devices. I believe that a great website starts with clean code and ends with a delighted user.
+                </p>
+                <p data-i18n="about-p3">
+                    Outside of coding, I enjoy learning new technologies and contributing to open-source projects. Feel free to explore my work in the projects section below!
+                </p>
+            </div>
+        </section>
+
+<section id="experience" class="section bg-dim">
+    <h2 class="section-title text-red" data-i18n="title-experience">
+        Experience & Skills 🚀
+    </h2>
+    <div class="experience-grid">
+        
+        <div class="card card-hover skills-card">
+            <h3 class="card-title text-white" data-i18n="skill-title">
+                Core Skills
+            </h3>
+            
+            <div id="skills-container" class="animate-skills">
+                <div class="skill-bar-item">
+                    <div class="skill-label">
+                        <span data-i18n="skill-label-frontend">Frontend: (React, Vue, JS)</span>
+                        <span>90%</span>
+                    </div>
+                    <div class="skill-bar-container">
+                        <div class="skill-bar" style="--skill-level: 90%;"></div>
+                    </div>
+                </div>
+
+                <div class="skill-bar-item">
+                    <div class="skill-label">
+                        <span data-i18n="skill-label-backend">Backend/DB: (Node.js, MongoDB)</span>
+                        <span>85%</span>
+                    </div>
+                    <div class="skill-bar-container">
+                        <div class="skill-bar" style="--skill-level: 85%;"></div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="card card-hover tools-card">
+            <h3 class="card-title text-white" data-i18n="skill-tools-title">
+                Tools & DevOps
+            </h3>
+            
+            <div id="tools-container" class="animate-skills">
+                <div class="skill-bar-item">
+                    <div class="skill-label">
+                        <span data-i18n="tool-label-git">Version Control: (Git, GitLab)</span>
+                        <span>95%</span>
+                    </div>
+                    <div class="skill-bar-container">
+                        <div class="skill-bar" style="--skill-level: 95%;"></div>
+                    </div>
+                </div>
+
+                <div class="skill-bar-item">
+                    <div class="skill-label">
+                        <span data-i18n="tool-label-devops">Containers/Deployment: (Docker, Netlify)</span>
+                        <span>75%</span>
+                    </div>
+                    <div class="skill-bar-container">
+                        <div class="skill-bar" style="--skill-level: 75%;"></div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+
+        <div class="card card-hover history-card">
+            <h3 class="card-title text-white" data-i18n="history-title">
+                Work History
+            </h3>
+            <ul class="history-list">
+                <li>
+                    <p class="history-role text-red" data-i18n="history-role1">Creative Developer</p>
+                    <p class="text-sm" data-i18n="history-date1">Tech Solutions Inc. | 2022 - Present</p>
+                    <p class="text-sm opacity-70" data-i18n="history-desc1">Developed and maintained high-traffic company websites.</p>
+                </li>
+                <li>
+                    <p class="history-role text-red mt-3" data-i18n="history-role2">Junior Web Designer</p>
+                    <p class="text-sm" data-i18n="history-date2">Design Studio Co. | 2020 - 2022</p>
+                    <p class="text-sm opacity-70" data-i18n="history-desc2">Assisted in front-end implementation for client projects.</p>
+                </li>
+            </ul>
+        </div>
+        
+    </div>
+</section>
+
+        <section id="projects" class="section">
+    <h2 class="section-title text-red" data-i18n="title-projects">
+        My Projects 💡
+    </h2>
+    <div class="projects-grid">
+        
+        <div class="project-card">
+            
+            <h3 class="project-title text-red" data-i18n="project1-title">Investment Manager</h3>
+            
+            <img 
+                class="project-image" 
+                data-i18n="project1-image" 
+                src="images/project1.png" 
+                alt="Screenshot of Investment Manager Webpage"
+            >
+            
+            <p class="project-desc text-sm" data-i18n="project1-desc">A concise description of the project.</p>
+            
+            <div class="project-tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+            </div>
+            
+            <a 
+                class="visit-site-button" 
+                data-i18n="project1-url" 
+                href="https://myonlyfansite.netlify.app/" 
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                <span data-i18n="btn-visit-site">Visit Site ↗</span>
+            </a>
+        </div>
+        
+        <div class="project-card">
+            
+            <h3 class="project-title text-red" data-i18n="project2-title">Page Replacement Simulator</h3>
+            
+            <img 
+                class="project-image" 
+                data-i18n="project2-image" 
+                src="images/project2.png" 
+                alt="Screenshot of Page Replacement Simulator"
+            >
+            
+            <p class="project-desc text-sm" data-i18n="project2-desc">A concise description of the project.</p>
+            
+            <div class="project-tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+                <span class="tag">JavaScript</span>
+            </div>
+            
+            <a 
+                class="visit-site-button" 
+                data-i18n="project2-url" 
+                href="https://prsjebs.netlify.app/" 
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                <span data-i18n="btn-visit-site">Visit Site ↗</span>
+            </a>
+        </div>
+        
+        <div class="project-card">
+            
+            <h3 class="project-title text-red" data-i18n="project3-title">User Management System</h3>
+            
+            <img 
+                class="project-image" 
+                data-i18n="project3-image" 
+                src="images/project3.png" 
+                alt="Screenshot of User Management System"
+            >
+            
+            <p class="project-desc text-sm" data-i18n="project3-desc">A concise description of the project.</p>
+            
+            <div class="project-tags">
+                <span class="tag">MySQL</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+            </div>
+            
+            <a 
+                class="visit-site-button" 
+                data-i18n="project3-url" 
+                href="https://crudwebjebs.netlify.app/" 
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                <span data-i18n="btn-visit-site">Visit Site ↗</span>
+            </a>
+        </div>
+        
+    </div>
+</section>
+
+        <section id="contact" class="section-contact">
+            <h2 class="section-title text-red" data-i18n="title-contact">
+                Get In Touch 👋
+            </h2>
+            <div class="contact-content">
+                <p class="text-center text-lg" data-i18n="contact-desc">
+                    I am currently open to new opportunities and exciting collaborations. Feel free to send me a message!
+                </p>
+                
+                <div class="contact-links">
+                    <a href="https://mail.google.com/mail/u/0/?fs=1&to=jericdeniel_ponce@sjp2cd.edu.ph&tf=cm" class="btn btn-primary" data-i18n="btn-email">
+                        Email Me
+                    </a>
+                    <a href="https://linkedin.com/in/jeric-deniel-ponce-5379572b7" target="_blank" class="btn btn-secondary" data-i18n="btn-linkedin">
+                        LinkedIn
+                    </a>
+                </div>
+                
+                <form class="contact-form">
+                    <input type="text" placeholder="Your Name" class="input-field" data-i18n="form-name">
+                    <input type="email" placeholder="Your Email" class="input-field" data-i18n="form-email">
+                    <textarea placeholder="Your Message" rows="4" class="input-field" data-i18n="form-message"></textarea>
+                    <button type="submit" class="btn btn-full btn-primary" data-i18n="btn-send">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </section>
+        
+        <footer>
+            <p data-i18n="footer-text">&copy; 2025 Jeric Ponce. All rights reserved.</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
