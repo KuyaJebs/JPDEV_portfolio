@@ -18,13 +18,13 @@ const translations = {
         
         // SKILL CARD LABELS
         'skill-title': 'Core Skills', 
-        'skill-label-frontend': 'Frontend: (React, Vue, JS)', 
-        'skill-label-backend': 'Backend/DB: (Node.js, MongoDB)', 
+        'skill-label-frontend': 'Frontend: (HTML, CSS, JS)', 
+        'skill-label-backend': 'Backend/DB: (Node.js, MySQL)', 
         
         // NEW TOOL CARD LABELS
         'skill-tools-title': 'Tools & DevOps',
-        'tool-label-git': 'Version Control: (Git, GitLab)',
-        'tool-label-devops': 'Containers/Deployment: (Docker, Netlify)',
+        'tool-label-git': 'Version Control: (Git, Github)',
+        'tool-label-devops': 'Deployment: (Infinity, Netlify)',
 
         // HISTORY CARD LABELS
         'history-title': 'Work History', 'history-role1': 'Creative Developer', 'history-date1': 'Tech Solutions Inc. | 2022 - Present', 'history-desc1': 'Developed and maintained high-traffic company websites.',
@@ -67,13 +67,13 @@ const translations = {
         
         // SKILL CARD LABELS
         'skill-title': 'Pangunahing Kasanayan', 
-        'skill-label-frontend': 'Frontend: (React, Vue, JS)', 
-        'skill-label-backend': 'Backend/DB: (Node.js, MongoDB)', 
+        'skill-label-frontend': 'Frontend: (HTML, CSS, JS)', 
+        'skill-label-backend': 'Backend/DB: (Node.js, MySQL)', 
         
         // NEW TOOL CARD LABELS
         'skill-tools-title': 'Kagamitan at DevOps',
-        'tool-label-git': 'Pagkontrol ng Bersyon: (Git, GitLab)',
-        'tool-label-devops': 'Mga Container/Deployment: (Docker, Netlify)',
+        'tool-label-git': 'Pagkontrol ng Bersyon: (Git, Github)',
+        'tool-label-devops': 'Mga Deployment: (Infinity, Netlify)',
 
         // HISTORY CARD LABELS
         'history-title': 'Kasaysayan ng Trabaho', 'history-role1': 'Malikhaing Developer', 'history-date1': 'Tech Solutions Inc. | 2022 - Kasalukuyan', 'history-desc1': 'Binuo at pinananatili ang mga website ng kumpanya na may mataas na trapiko.',
@@ -116,13 +116,13 @@ const translations = {
         
         // SKILL CARD LABELS
         'skill-title': 'Habilidades Principales', 
-        'skill-label-frontend': 'Frontend: (React, Vue, JS)', 
-        'skill-label-backend': 'Backend/BD: (Node.js, MongoDB)', 
+        'skill-label-frontend': 'Frontend: (HTML, CSS, JS)', 
+        'skill-label-backend': 'Backend/BD: (Node.js, MySQL)', 
 
         // NEW TOOL CARD LABELS
         'skill-tools-title': 'Herramientas y DevOps',
-        'tool-label-git': 'Control de Versiones: (Git, GitLab)',
-        'tool-label-devops': 'Contenedores/Implementación: (Docker, Netlify)',
+        'tool-label-git': 'Control de Versiones: (Git, Github)',
+        'tool-label-devops': 'Implementación: (Infinity, Netlify)',
         
         // HISTORY CARD LABELS
         'history-title': 'Historial Laboral', 'history-role1': 'Desarrollador Creativo', 'history-date1': 'Tech Solutions Inc. | 2022 - Presente', 'history-desc1': 'Desarrollé y mantuve sitios web de alta usabilidad.',
@@ -165,13 +165,13 @@ const translations = {
         
         // SKILL CARD LABELS
         'skill-title': '核心技能', 
-        'skill-label-frontend': '前端: (React, Vue, JS)', 
-        'skill-label-backend': '后端/数据库: (Node.js, MongoDB)', 
+        'skill-label-frontend': '前端: (HTML, CSS, JS)', 
+        'skill-label-backend': '后端/数据库: (Node.js, MySQL)', 
         
         // NEW TOOL CARD LABELS
         'skill-tools-title': '工具和运维',
-        'tool-label-git': '版本控制: (Git, GitLab)',
-        'tool-label-devops': '容器/部署: (Docker, Netlify)',
+        'tool-label-git': '版本控制: (Git, Github)',
+        'tool-label-devops': '容器/部署: (Infinity, Netlify)',
         
         // HISTORY CARD LABELS
         'history-title': '工作经历', 'history-role1': '创意开发员', 'history-date1': 'Tech Solutions Inc. | 2022 - 至今', 'history-desc1': '开发并维护高流量的公司网站。',
@@ -214,13 +214,13 @@ const translations = {
         
         // SKILL CARD LABELS
         'skill-title': 'Compétences de Base', 
-        'skill-label-frontend': 'Frontend: (React, Vue, JS)', 
-        'skill-label-backend': 'Backend/DB: (Node.js, MongoDB)', 
+        'skill-label-frontend': 'Frontend: (HTML, CSS, JS)', 
+        'skill-label-backend': 'Backend/DB: (Node.js, MySQL)', 
         
         // NEW TOOL CARD LABELS
         'skill-tools-title': 'Outils & DevOps',
-        'tool-label-git': 'Contrôle de Version: (Git, GitLab)',
-        'tool-label-devops': 'Conteneurs/Déploiement: (Docker, Netlify)',
+        'tool-label-git': 'Contrôle de Version: (Git, Github)',
+        'tool-label-devops': 'Déploiement: (Infinity, Netlify)',
         
         // HISTORY CARD LABELS
         'history-title': 'Historique de Travail', 'history-role1': 'Développeur Créatif', 'history-date1': 'Tech Solutions Inc. | 2022 - Présent', 'history-desc1': 'Développé et maintenu des sites Web d\'entreprise à fort trafic.',
@@ -778,3 +778,4 @@ window.onload = function() {
     initializeSkillBarAnimation(); 
 
 }
+
