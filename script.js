@@ -34,7 +34,7 @@ const translations = {
         'project1-title': 'Investment Manager', 
         'project1-image': 'images/project1.png', 
         'project1-desc': 'A full-stack app using React & Node.js for tracking and managing personal financial investments efficiently.',
-        'project1-url': 'https://invest-manager.example.com', 
+        'project1-url': 'https://myonlyfansite.netlify.app/', 
         
         'project2-title': 'Scalable E-commerce Platform', 
         'project2-image': 'images/project2.png', 
@@ -776,4 +776,5 @@ window.onload = function() {
     
     // 5. Initialize skill bar animation (updated to observe two containers)
     initializeSkillBarAnimation(); 
+
 }
